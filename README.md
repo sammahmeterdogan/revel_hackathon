@@ -1,4 +1,3 @@
-
 ---
 
 # REVEL KITTI Dataset Generation and YOLOv10 Training Pipeline  
@@ -242,9 +241,11 @@ cat "$YAML_PATH"
 > train: images/train
 > val: images/val
 > names:
->   0: bottle
->   1: can
->   2: box
+>   0: allen_key.usd
+>   1: dewalt_battery_small.usd
+>   2: dewalt_drill.usd
+>   3: makita_trimmer.usd
+>   4: stanley_cup.usd
 > ```
 
 ---
@@ -380,5 +381,3 @@ This pipeline integrates components from NVIDIA Omniverse, Ultralytics YOLO, and
 
 > Prepared by: Şamma ERDOĞAN  
 > LycheeAI x REVEL Hackathon — September 2025
-
---- 
